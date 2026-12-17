@@ -1,0 +1,30 @@
+{
+  "name": "ai-lab",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "scripts": {
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "dev": "pnpm --filter @ai-lab/phase0 dev",
+    "db:migrate": "pnpm --filter @ai-lab/db migrate",
+    "db:migrate:test": "pnpm --filter @ai-lab/db migrate:test",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down"
+  },
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    }
+  }
+}
